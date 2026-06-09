@@ -1,0 +1,14 @@
+C:\Users\Administrator\source\repos\Class_0609_2\bin\Debug\net10.0\Class_0609_2.exe
+C:\Users\Administrator\source\repos\Class_0609_2\bin\Debug\net10.0\Class_0609_2.deps.json
+C:\Users\Administrator\source\repos\Class_0609_2\bin\Debug\net10.0\Class_0609_2.runtimeconfig.json
+C:\Users\Administrator\source\repos\Class_0609_2\bin\Debug\net10.0\Class_0609_2.dll
+C:\Users\Administrator\source\repos\Class_0609_2\bin\Debug\net10.0\Class_0609_2.pdb
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\Class_0609_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\Class_0609_2.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\Class_0609_2.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\Class_0609_2.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\Class_0609_2.dll
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\refint\Class_0609_2.dll
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\Class_0609_2.pdb
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\Class_0609_2.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\Class_0609_2\obj\Debug\net10.0\ref\Class_0609_2.dll
